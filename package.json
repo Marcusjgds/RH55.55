@@ -1,0 +1,17 @@
+{
+  "name": "site11-recrutement-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord SCP SITE 11 — envoie des DM automatiques pour le suivi des candidatures",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "firebase-admin": "^12.6.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
