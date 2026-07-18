@@ -63,6 +63,10 @@ function setupCandidatureListener() {
             await sendDM(cand.discordId,
               `❌ Ta candidature pour **${cand.posteNom}** n'a malheureusement pas été retenue cette fois-ci. Tu peux retenter ta chance dans 24h. Merci de ton intérêt pour SCP SITE 11 !`);
           }
+          if (cand.statut === 'vire') {
+            await sendDM(cand.discordId,
+              `⛔ Tu as été retiré(e) du poste **${cand.posteNom}** sur SCP SITE 11.\n\nTu peux repostuler à ce poste dès maintenant si tu le souhaites.`);
+          }
         }
       });
     },
